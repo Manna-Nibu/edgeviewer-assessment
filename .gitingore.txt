@@ -1,0 +1,10 @@
+.gradle/
+local.properties
+/.idea/
+build/
+app/build/
+**/build/
+.DS_Store
+OpenCV-android-sdk/
+node_modules/
+web/dist/
